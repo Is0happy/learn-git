@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "547027374172",
+    "project_id": "geonote-a0888",
+    "storage_bucket": "geonote-a0888.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547027374172:android:087ed404ab21cdbc2cd699",
+        "android_client_info": {
+          "package_name": "com.example.geonote"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKHc69bY0EbhXb0lw7Z1HTtWPtV1RGvK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
